@@ -35,9 +35,7 @@ streamlit run app.py
 
 ## Deployed app (Render)
 
-After deploying on Render, replace this placeholder with your live URL:
-
-**Live app:** `https://<APP_NAME>.onrender.com/`
+**Live app:** https://vehicles-app-8pfe.onrender.com/
 
 ### Render settings
 
